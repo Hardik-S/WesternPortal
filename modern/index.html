@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Western Portal — Modern Hub</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="topbar">
+        <p class="eyebrow">Legacy Repo Rebuilder Modernization</p>
+        <h1>Western Portal</h1>
+        <p class="sub">Modern portal entrypoint with faster navigation and smarter discovery.</p>
+      </header>
+
+      <section class="controls" aria-label="portal controls">
+        <input
+          id="siteSearch"
+          type="search"
+          placeholder="Search by service name or URL..."
+          aria-label="Search Western portal links"
+        />
+        <div id="categoryChips" class="chips" aria-label="filter by category"></div>
+      </section>
+
+      <section id="stats" class="stats" aria-live="polite"></section>
+
+      <section id="recent" class="recent" hidden>
+        <h2>Recent launches</h2>
+        <div id="recentList" class="cards"></div>
+      </section>
+
+      <section class="cards" id="siteCards" aria-label="all western links"></section>
+
+      <section class="notes">
+        <p>
+          You can open any link in one click. This surface keeps the same goal as the
+          legacy popup and is intentionally separate from it.
+        </p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

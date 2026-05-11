@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Western University Home",
+    "url": "https://www.uwo.ca/",
+    "category": "Official",
+    "description": "Official announcements, policies, and campus landing pages."
+  },
+  {
+    "title": "Student Services",
+    "url": "https://student.uwo.ca/",
+    "category": "Academics",
+    "description": "Registration, academic records, and student support links."
+  },
+  {
+    "title": "OWL",
+    "url": "https://owl.uwo.ca/portal",
+    "category": "Academics",
+    "description": "Digital learning portal for courses and course resources."
+  },
+  {
+    "title": "Events",
+    "url": "http://events.westernu.ca/",
+    "category": "Campus Life",
+    "description": "Upcoming events and student life activities."
+  },
+  {
+    "title": "WebMail",
+    "url": "https://adfs.uwo.ca/adfs/ls/?wa=wsignin1.0&wtrealm=urn:federation:MicrosoftOnline&wctx=bk%3D1406747354%26LoginOptions%3D3",
+    "category": "Productivity",
+    "description": "Sign-in access to institutional email and cloud productivity."
+  },
+  {
+    "title": "Discord",
+    "url": "https://discord.gg/HYt64G",
+    "category": "Community",
+    "description": "Community and peer study channels."
+  }
+]
