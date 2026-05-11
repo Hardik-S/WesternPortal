@@ -1,4 +1,4 @@
-# Western Portal Modern Surface (legacy rebuilder)
+﻿# Western Portal Modern Surface (legacy rebuilder)
 
 ## Original behavior preserved
 
@@ -19,14 +19,16 @@ This rebuild keeps the same functional goal:
   - Recent-launch memory using local storage
   - Per-card details and clearer action UX
   - Sort controls, clear-search, and clear-recent actions
+  - Persistent usage ranking stored in local storage
   - Empty-state handling when filters return no matches
+  - Copy destination link actions per card
 - Improved responsiveness and visual hierarchy for desktop and popup-like usage
 
 ## Logical extension in this run
 
 - Kept the same destination set and preserved extension behavior, then added a continuity-safe extension bridge:
   - `popup.html` now links to `modern/index.html` as an opt-in modern experience.
-  - Modern surface now adds deterministic sorting, robust localStorage parsing, and clearer controls for search/recent history.
+  - Modern surface now adds deterministic sorting, robust localStorage parsing, clearer search/recent actions, and usage ranking.
 - Added safer handling for malformed local storage so launch history cannot break rendering.
 
 ## Legacy-to-modern mapping
@@ -55,4 +57,4 @@ Open `modern/index.html` directly, or use the new `Open modern experience` link 
 
 ## Next logical improvement
 
-- Add a small “Copy destination link” action and optional URL open analytics counter in local storage to support quick workflow telemetry.
+- Add usage snapshot export and optional restore/import workflow for quick handoff and portability.

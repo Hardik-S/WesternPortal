@@ -29,6 +29,7 @@
           <select id="sortOrder" class="sort-select" aria-label="Sort portal destinations">
             <option value="title-asc">Title (A to Z)</option>
             <option value="title-desc">Title (Z to A)</option>
+            <option value="usage">Usage count</option>
             <option value="category">Category</option>
           </select>
           <a id="legacyLink" class="chip ghost-chip" href="../popup.html">Open legacy popup</a>
@@ -46,6 +47,14 @@
         <div id="recentList" class="cards"></div>
       </section>
 
+      <section id="usage" class="usage" hidden>
+        <h2>
+          Most used destinations
+          <button id="clearUsage" type="button" class="btn ghost small">Clear counts</button>
+        </h2>
+        <div id="usageList" class="cards compact"></div>
+      </section>
+
       <section class="cards" id="siteCards" aria-label="all western links"></section>
 
       <section class="notes">
@@ -53,6 +62,7 @@
           You can open any link in one click. This surface keeps the same goal as the
           legacy popup and is intentionally separate from it.
         </p>
+        <p id="actionMessage" role="status" aria-live="polite" class="muted-note"></p>
       </section>
     </main>
 
