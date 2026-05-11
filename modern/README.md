@@ -18,7 +18,16 @@ This rebuild keeps the same functional goal:
   - Category chips for quick filtering
   - Recent-launch memory using local storage
   - Per-card details and clearer action UX
-- Improved responsiveness and visual hierarchy for desktop and mobile popup-like usage
+  - Sort controls, clear-search, and clear-recent actions
+  - Empty-state handling when filters return no matches
+- Improved responsiveness and visual hierarchy for desktop and popup-like usage
+
+## Logical extension in this run
+
+- Kept the same destination set and preserved extension behavior, then added a continuity-safe extension bridge:
+  - `popup.html` now links to `modern/index.html` as an opt-in modern experience.
+  - Modern surface now adds deterministic sorting, robust localStorage parsing, and clearer controls for search/recent history.
+- Added safer handling for malformed local storage so launch history cannot break rendering.
 
 ## Legacy-to-modern mapping
 
@@ -32,22 +41,18 @@ This rebuild keeps the same functional goal:
 ## Rejected approaches
 
 - Not replacing the original extension popup (preserves historical implementation as required).
-- Not introducing a backend (the legacy surface is purely static so the rebuild remains static and low-risk).
+- Not introducing a backend (the legacy surface is static so the rebuild remains static and low-risk).
 - Not converting to a non-Chrome-only app in this increment; this keeps scope aligned with the existing stack.
 
 ## Quick run
 
-Open `modern/index.html` directly to use the rebuilt surface.
-
-```text
-modern/index.html
-```
+Open `modern/index.html` directly, or use the new `Open modern experience` link in `popup.html` to launch the modern surface from the extension flow.
 
 ## Extension boundary
 
-- Legacy files (`popup.html`, `css/popup.css`, `js/popup.js`, `manifest.json`) are intentionally untouched.
-- This modernization is additive and isolated to `modern/`.
+- Legacy files (`popup.html`, `css/popup.css`, `js/popup.js`, `manifest.json`) are intentionally untouched in behavior.
+- This modernization is additive and isolated to `modern/`, plus an opt-in navigation action from legacy popup.
 
 ## Next logical improvement
 
-- Wire this `modern/` surface into extension flow by adding a "Try modern" action in the legacy popup once core behavior is further validated.
+- Add a small “Copy destination link” action and optional URL open analytics counter in local storage to support quick workflow telemetry.

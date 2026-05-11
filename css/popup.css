@@ -113,3 +113,23 @@ header {
 .icons #discord-icon i {
   margin-left: 0.22em;
 }
+
+.modern-link {
+  padding: 8px 20px 16px;
+  border-top: 1.5px solid #582c83;
+}
+
+.modern-btn {
+  display: inline-block;
+  background-color: #582c83;
+  color: whitesmoke;
+  border-radius: 14px;
+  padding: 0.55em 0.95em;
+  text-decoration: none;
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+.modern-btn:hover {
+  background-color: black;
+}

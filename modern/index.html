@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Western Portal — Modern Hub</title>
+    <title>Western Portal - Modern Hub</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -15,19 +15,34 @@
       </header>
 
       <section class="controls" aria-label="portal controls">
-        <input
-          id="siteSearch"
-          type="search"
-          placeholder="Search by service name or URL..."
-          aria-label="Search Western portal links"
-        />
+        <div class="search-row">
+          <input
+            id="siteSearch"
+            type="search"
+            placeholder="Search by service name or URL..."
+            aria-label="Search Western portal links"
+          />
+          <button id="clearSearch" type="button" class="btn ghost">Clear</button>
+        </div>
+        <div class="toolbar-row">
+          <label for="sortOrder" class="sort-label">Sort</label>
+          <select id="sortOrder" class="sort-select" aria-label="Sort portal destinations">
+            <option value="title-asc">Title (A to Z)</option>
+            <option value="title-desc">Title (Z to A)</option>
+            <option value="category">Category</option>
+          </select>
+          <a id="legacyLink" class="chip ghost-chip" href="../popup.html">Open legacy popup</a>
+        </div>
         <div id="categoryChips" class="chips" aria-label="filter by category"></div>
       </section>
 
       <section id="stats" class="stats" aria-live="polite"></section>
 
       <section id="recent" class="recent" hidden>
-        <h2>Recent launches</h2>
+        <h2>
+          Recent launches
+          <button id="clearRecent" type="button" class="btn ghost small">Clear</button>
+        </h2>
         <div id="recentList" class="cards"></div>
       </section>
 
